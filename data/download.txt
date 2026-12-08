@@ -1,0 +1,3 @@
+https://huggingface.co/facebook/dinov3-vitl16-pretrain-sat493m
+
+https://huggingface.co/IGNF/FLAIR-INC_rgb_15cl_mitb5-unet
